@@ -6,7 +6,7 @@ last_updated: 2026-12-24
 
 # Licenses
 
-What came from where, and what you may do with it. This is a summary, not legal advice. The toolkit itself has no license yet: it is private, so don't pass it on.
+What came from where, and what you may do with it. This is a summary, not legal advice. The toolkit's own code has no license yet, so ask its owner before you reuse or share it.
 
 ## In this folder
 
@@ -14,7 +14,7 @@ What came from where, and what you may do with it. This is a summary, not legal 
 | :-- | :-- | :-- |
 | Montserrat, Be Vietnam Pro, Fraunces, Anton fonts | Their makers, listed in the `LICENSE` file beside each | SIL Open Font License: free to use in videos and to share, with that file |
 | `calm-keys`, `tense-pulse`, and the three sounds | Made by `scripts/generate_audio_assets.py` | Nobody else's work |
-| Credit Cowboy logo | The Credit Cowboy page | For Credit Cowboy videos only. Change `brand` and `logo` for anything else |
+| Credit Cowboy name and logo | The Credit Cowboy page, which owns them | For Credit Cowboy videos only. Change `brand` and `logo` for anything else |
 
 Georgia and Franklin Gothic, in the `cowboy` look, come with Windows. They are not in this folder, so don't add them.
 

@@ -32,10 +32,10 @@ Setup checks for these and offers to install them: Python 3.13, FFmpeg (cuts and
 
 ## Set it up
 
-1. Open PowerShell in the folder where you want the toolkit, and copy it from GitHub. The person who invited you has the address.
+1. Open PowerShell in the folder where you want the toolkit, and copy it from GitHub.
 
    ```powershell
-   git clone <address> video-toolkit
+   git clone https://github.com/w-ducdoan/video-toolkit.git
    ```
 
 2. Go into the folder and run setup. It asks before it installs any program, and it is safe to run again.
