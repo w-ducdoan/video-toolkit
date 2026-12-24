@@ -1,0 +1,17 @@
+{
+ "clip": "clips/clip.mp4",
+ "keep": [[0, 4], [6, 12]],
+ "dissolve": 0.35,
+ "seats": { "left": [0.28, 0.6], "right": [0.74, 0.6] },
+ "labels": [
+  { "at": 1, "seat": "left", "text": "SAYS HELLO" },
+  { "at": 7, "seat": "right", "text": "ANSWERS" }
+ ],
+ "cards": [
+  { "from": 0.5, "to": 4, "text": "What is happening", "sub": "one short line", "y": 0.2 },
+  { "from": 6.5, "playing": ["Ah", "10c"], "y": 0.74 }
+ ],
+ "cutaways": [],
+ "bursts": [],
+ "closing": { "text": "THE END", "seconds": 2 }
+}

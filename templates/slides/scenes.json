@@ -1,0 +1,44 @@
+{
+ "language": "en",
+ "voice": "am_michael",
+ "speed": 1.1,
+ "theme": "paper",
+ "music": { "track": "calm-keys" },
+ "sfx": true,
+ "scenes": [
+  {
+   "type": "title",
+   "title": "Your question here?",
+   "kicker": "One short line under it",
+   "text": "Open with the question people want answered."
+  },
+  {
+   "type": "flow",
+   "heading": "Two choices",
+   "join": "or",
+   "steps": [{ "text": "The first choice" }, { "text": "The second choice", "accent": true }],
+   "text": "Show the first choice, or the second choice."
+  },
+  {
+   "type": "stat",
+   "label": "Example: a $100 loan",
+   "value": 12,
+   "suffix": "%",
+   "note": "interest a year",
+   "text": "Give one number, like 12%, and say it is an example.",
+   "speak": "Give one number, like twelve percent, and say it is an example."
+  },
+  {
+   "type": "compare",
+   "heading": "After one year",
+   "rows": [{ "label": "You borrow", "value": 100, "display": "$100" }, { "label": "You owe", "value": 112, "display": "$112", "accent": true }],
+   "text": "You borrow $100, and after a year you owe $112.",
+   "speak": "You borrow a hundred dollars, and after a year you owe a hundred and twelve."
+  },
+  {
+   "type": "title",
+   "title": "The one thing to remember",
+   "text": "Then close with the one thing to remember."
+  }
+ ]
+}

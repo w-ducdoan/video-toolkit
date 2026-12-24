@@ -1,0 +1,6 @@
+{
+ "name": "Night look",
+ "about": "Pale outlines on near-black navy, one lit object at a time, with a bold headline at top left.",
+ "area": [310, 1250],
+ "fonts": [{ "family": "Mont", "weight": 700, "file": "assets/fonts/montserrat/Montserrat-Bold.woff2" }]
+}

@@ -1,0 +1,20 @@
+{
+ "look": "cowboy",
+ "language": "en",
+ "voice": "am_michael",
+ "speed": 1.2,
+ "company": "WOBBLY LLAMA",
+ "brand": "CREDIT COWBOY",
+ "logo": "cc-hat",
+ "footer": "The Wobbly Llama Loan",
+ "sources": "Made-up company and numbers",
+ "music": { "track": "tense-pulse", "level": -20, "lift": 5 },
+ "scenes": [
+  { "id": "hook", "pause": 0.3, "text": "This coffee chain is growing fast, and it still can't pay its bill." },
+  { "id": "loan", "pause": 0.15, "text": "Wobbly Llama borrowed $6 million to open new shops.", "speak": "Wobbly Llama borrowed six million dollars to open new shops." },
+  { "id": "interest", "pause": 0.2, "text": "At 10%, that's $600,000 of interest every year.", "speak": "At ten percent, that's six hundred thousand dollars of interest every year." },
+  { "id": "earnings", "pause": 0.2, "text": "But the shops only make $500,000 before that bill.", "speak": "But the shops only make five hundred thousand dollars before that bill." },
+  { "id": "gap", "pause": 0.35, "text": "So every year, it comes up $100,000 short.", "speak": "So every year, it comes up a hundred thousand dollars short." },
+  { "id": "lesson", "pause": 0.1, "text": "Growing isn't enough. What you earn has to cover what you owe." }
+ ]
+}

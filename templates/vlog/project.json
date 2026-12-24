@@ -1,0 +1,5 @@
+{
+ "kind": "vlog",
+ "about": "your clips cut to a voiceover, with word captions and a clock label",
+ "folders": ["clips", "audio"]
+}

@@ -1,0 +1,12 @@
+{
+ "title": "Things|ranked by you",
+ "language": "en",
+ "music": false,
+ "tiers": [{ "name": "S" }, { "name": "A" }, { "name": "B" }, { "name": "C" }, { "name": "D" }],
+ "sections": [
+  { "text": "Say what you are ranking and tease the winner." },
+  { "name": "First thing", "tier": "C", "lands_on": "First", "text": "First thing goes in C, and here is why." },
+  { "name": "Second thing", "tier": "A", "lands_on": "Second", "text": "Second thing goes in A, and here is why." },
+  { "name": "Third thing", "tier": "S", "lands_on": "Third", "text": "Third thing is my only S, and here is why." }
+ ]
+}

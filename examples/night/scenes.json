@@ -1,0 +1,20 @@
+{
+ "look": "night",
+ "language": "en",
+ "voice": "am_michael",
+ "speed": 1.2,
+ "company": "ZORPTASTIC",
+ "brand": "CREDIT COWBOY",
+ "logo": "cc-hat",
+ "tag": "EXAMPLE",
+ "sources": "Made-up company and numbers",
+ "music": { "track": "tense-pulse", "level": -20, "lift": 5 },
+ "scenes": [
+  { "id": "hook", "pause": 0.35, "text": "The owners put in $40 million, and they get back zero.", "speak": "The owners put in forty million dollars, and they get back zero." },
+  { "id": "price", "pause": 0.2, "text": "They bought Zorptastic Toys for $100 million, and $60 million of that was a loan.", "speak": "They bought Zorptastic Toys for a hundred million dollars, and sixty million of that was a loan." },
+  { "id": "fall", "pause": 0.3, "text": "Then kids stopped buying the toys, and now it sells for $50 million.", "speak": "Then kids stopped buying the toys, and now it sells for fifty million." },
+  { "id": "first", "pause": 0.2, "text": "The lenders get paid first, so all of it goes to them." },
+  { "id": "last", "pause": 0.3, "text": "The owners are last in line, and there's nothing left." },
+  { "id": "lesson", "pause": 0.1, "text": "That's the deal: owners can win the most, and they lose first." }
+ ]
+}

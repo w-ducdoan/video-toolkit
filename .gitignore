@@ -1,0 +1,43 @@
+# Your own settings and keys
+local.json
+.env
+.env.*
+*.key
+*.pem
+
+# Big things setup.cmd makes or downloads
+.venv/
+.cache/
+node_modules/
+__pycache__/
+*.pyc
+
+# Videos in progress. They can hold private footage, so they never go in the repo.
+projects/
+
+# Finished videos, footage and voice files, wherever they are saved
+*.mp4
+*.mov
+*.m4v
+*.mkv
+*.webm
+*.avi
+*.mp3
+*.m4a
+*.aac
+*.flac
+*.ogg
+*.wav
+# The only sounds that ship: these five are made by scripts/generate_audio_assets.py
+!assets/audio/music/calm-keys.wav
+!assets/audio/music/tense-pulse.wav
+!assets/audio/sfx/whoosh.wav
+!assets/audio/sfx/pop.wav
+!assets/audio/sfx/land.wav
+
+# Leftovers
+.DS_Store
+Thumbs.db
+desktop.ini
+.obsidian/
+.claude/settings.local.json

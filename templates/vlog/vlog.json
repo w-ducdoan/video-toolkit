@@ -1,0 +1,26 @@
+{
+ "language": "en",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "caption_color": "#ffe500",
+ "music": { "track": "calm-keys", "level": -30 },
+ "lines": [
+  {
+   "text": "Say what kind of day this is.",
+   "shots": [
+    { "clip": "clip-1.mp4", "from": 0, "share": 0.6, "sound": 0.12 },
+    { "clip": "clip-2.mp4", "from": 0 }
+   ]
+  },
+  {
+   "tag": "8:00 AM",
+   "text": "Then walk through it, one place at a time.",
+   "shots": [{ "clip": "clip-2.mp4", "from": 3 }]
+  },
+  {
+   "tag": "6:00 PM",
+   "text": "And end with how it felt.",
+   "shots": [{ "clip": "clip-1.mp4", "from": 4 }]
+  }
+ ]
+}

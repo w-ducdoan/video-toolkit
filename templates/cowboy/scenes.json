@@ -1,0 +1,18 @@
+{
+ "look": "cowboy",
+ "language": "en",
+ "voice": "am_michael",
+ "speed": 1.2,
+ "company": "COMPANY",
+ "brand": "CREDIT COWBOY",
+ "logo": "cc-hat",
+ "footer": "Case Study Title",
+ "sources": "Source: replace this line",
+ "music": { "track": "tense-pulse", "level": -20, "lift": 5 },
+ "scenes": [
+  { "id": "hook", "pause": 0.3, "text": "Start with the most surprising number in the story." },
+  { "id": "who", "pause": 0.2, "text": "Then say who it happened to, in one line." },
+  { "id": "loan", "pause": 0.2, "text": "Show the loan with one amount, like $100 million.", "speak": "Show the loan with one amount, like a hundred million dollars." },
+  { "id": "lesson", "pause": 0.1, "text": "End with the one thing people should remember." }
+ ]
+}
